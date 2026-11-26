@@ -1,0 +1,52 @@
+[
+  {
+    "question": "YashanDB 是什么？它有什么核心特性？",
+    "expected_keywords": ["崖山数据库", "深圳计算科学研究院", "数据库管理系统"],
+    "category": "Product-Overview"
+  },
+  {
+    "question": "YashanDB 支持哪些部署形态？各自适用于什么场景？",
+    "expected_keywords": ["单机", "共享存储集群", "分布式"],
+    "category": "Product-Overview"
+  },
+  {
+    "question": "如何用 SQL 在 YashanDB 中创建一张表？请给出示例。",
+    "expected_keywords": ["CREATE TABLE", "PRIMARY KEY"],
+    "category": "SQL-Statements"
+  },
+  {
+    "question": "YashanDB 如何进行数据库备份？支持哪些备份方式？",
+    "expected_keywords": ["物理备份", "逻辑备份", "增量备份", "yasrman"],
+    "category": "Database-Administration"
+  },
+  {
+    "question": "YashanDB 支持哪些事务隔离级别？默认是哪个？",
+    "expected_keywords": ["读已提交", "串行化", "MVCC"],
+    "category": "Product-Concepts"
+  },
+  {
+    "question": "如何在 Linux 上安装 YashanDB？需要什么环境准备？",
+    "expected_keywords": ["yasinstaller", "操作系统", "安装"],
+    "category": "Installation-and-Upgrade"
+  },
+  {
+    "question": "YashanDB 支持哪些数据类型？",
+    "expected_keywords": ["NUMBER", "VARCHAR", "DATE", "TIMESTAMP", "CLOB", "BLOB"],
+    "category": "SQL-Statements"
+  },
+  {
+    "question": "YashanDB 如何进行 SQL 性能调优？有哪些工具？",
+    "expected_keywords": ["执行计划", "EXPLAIN", "统计信息", "索引"],
+    "category": "Performance-Tuning"
+  },
+  {
+    "question": "YashanDB 有哪些安全特性？",
+    "expected_keywords": ["审计", "加密", "权限", "安全策略"],
+    "category": "Product-Security"
+  },
+  {
+    "question": "如何通过 JDBC 连接 YashanDB？请给出 Java 代码示例。",
+    "expected_keywords": ["JDBC", "Driver", "Connection"],
+    "category": "Development-Guide"
+  }
+]

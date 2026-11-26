@@ -1,0 +1,31 @@
+# 环境变量
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# ChromaDB 数据
+chroma_db_llamaindex/
+chroma_db_langchain/
+
+# 爬取的原始文档（太大，不入库）
+raw_docs/
+
+# Node
+node_modules/
+frontend/dist/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db

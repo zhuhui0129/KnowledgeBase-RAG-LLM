@@ -1,0 +1,17 @@
+git remote
+git remote remove origin
+git remote add my  git@git-tools.yasdb.com:zhuhui/ymp-api-test.git
+git pull my 1111(branch)
+git remote add origin  git@git-tools.yasdb.com:cod-noah/api-test/ymp-api-test.git
+git push origin beta(branch)
+git status
+git add testcase/yas_2_mysql/primary_key/test_muti_pri.py
+git commit -m "tmp"
+git push my 1111
+
+
+git remote -v
+my      git@git-tools.yasdb.com:zhuhui/ymp-api-test.git (fetch)
+my      git@git-tools.yasdb.com:zhuhui/ymp-api-test.git (push)
+origin  git@git-tools.yasdb.com:cod-noah/api-test/ymp-api-test.git (fetch)
+origin  git@git-tools.yasdb.com:cod-noah/api-test/ymp-api-test.git (push)
